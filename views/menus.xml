@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fabricq_suite.menu_payplans" model="ir.ui.menu">
+        <field name="action" ref="fabricq_payment_plan_action"/>
+    </record>
+    <menuitem id="menu_fabricq_payment_plan" name="Maksājumu plāni" parent="fabricq_suite.menu_payplans" action="fabricq_payment_plan_action" sequence="10"/>
+</odoo>
